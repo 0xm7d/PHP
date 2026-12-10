@@ -1,0 +1,25 @@
+<?php
+$product = "Keyboard";
+$stock = 15;
+$requestedQuantity = 8;
+$minimumStock = 5;
+$price = 250;
+$budget = 300;
+$available = $stock > 0;
+$out_stock = $stock <= 0;
+$critical = $stock <= $minimumStock;
+$requested = $requestedQuantity <= $stock;
+$affordable = $budget >= $price;
+echo "Product : " . $product . "\n";
+echo "Stock : " . $stock . "\n";
+echo "Requested quantity : " . $requestedQuantity . "\n";
+echo "Is available :  ";
+var_dump($available);
+echo "Is out of stock :";
+var_dump($out_stock);
+echo "Is critical stock : ";
+var_dump($critical);
+echo "Is requested quantity available : ";
+var_dump($requested);
+echo "Is product affordable :";
+var_dump($affordable);
